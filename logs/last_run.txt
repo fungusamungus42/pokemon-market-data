@@ -1,0 +1,45 @@
+tcgcsv last updated 2026-11-27T20:06:22+0000
+  1/222 groups
+  41/222 groups
+  81/222 groups
+  121/222 groups
+  161/222 groups
+  201/222 groups
+catalog 28257 singles in 222 sets; 45842 prices; today added
+backfill 34 monthly points
+  2024-02-22: 33438 single prices
+  2024-03-22: 33793 single prices
+  2024-04-22: 34054 single prices
+  2024-05-22: 34432 single prices
+  2024-06-22: 34502 single prices
+  2024-07-22: 34615 single prices
+  2024-08-22: 34830 single prices
+  2024-09-22: 35314 single prices
+  2024-10-22: 35312 single prices
+  2024-11-22: 35789 single prices
+  2024-12-22: 35921 single prices
+  2025-01-22: 36443 single prices
+  2025-02-22: 36616 single prices
+  2025-03-22: 36755 single prices
+  2025-04-22: 37154 single prices
+  2025-05-22: 37172 single prices
+  2025-06-22: 37634 single prices
+  2025-07-22: 38360 single prices
+  2025-08-22: 38622 single prices
+  2025-09-22: 38759 single prices
+  2025-10-22: 39052 single prices
+  2025-11-22: 39308 single prices
+  2025-12-22: 39344 single prices
+  2026-01-22: 39445 single prices
+  2026-02-22: 40063 single prices
+  2026-03-22: 40090 single prices
+  2026-04-22: 40413 single prices
+  2026-05-22: 40740 single prices
+  2026-06-22: 40780 single prices
+  2026-07-22: 41108 single prices
+  2026-08-22: 41184 single prices
+  2026-09-22: 41414 single prices
+  2026-10-22: 41389 single prices
+  2026-11-22: 41765 single prices
+history: 14488 card printings, 35 dates (2024-02-22 to 2026-11-27)
+fetch: success  run: 2026-11-28T00:10:07Z
