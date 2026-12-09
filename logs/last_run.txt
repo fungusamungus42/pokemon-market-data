@@ -1,10 +1,10 @@
-tcgcsv last updated 2026-12-08T20:09:21+0000
+tcgcsv last updated 2026-12-09T20:06:35+0000
   1/222 groups
   41/222 groups
   81/222 groups
   121/222 groups
   161/222 groups
   201/222 groups
-catalog 28257 singles in 222 sets; 45849 prices; today added
-history: 14609 card printings, 46 dates (2024-02-22 to 2026-12-08)
-fetch: success  run: 2026-12-08T22:36:38Z
+catalog 28257 singles in 222 sets; 45837 prices; today added
+history: 14613 card printings, 47 dates (2024-02-22 to 2026-12-09)
+fetch: success  run: 2026-12-09T22:46:50Z
